@@ -1,60 +1,36 @@
 ---
 layout: career
 title: Selected Work
-description: End-to-end cloud engineering and applied ML for global supply chain operations, with hands-on GCP and AWS experience.
+description: Three examples of production forecasting, network optimization, and hands-on cloud delivery at Ocean Network Express.
 permalink: /work/
 ---
 
 <div class="work-page">
   <h1>Selected Work</h1>
-  <p>I work at the intersection of <strong>software engineering, applied ML, and supply chain operations</strong>. Much of my work is forward-deployed in practice: I work directly with planners and operational teams to understand a workflow, build a solution, deploy it to the cloud, and improve it based on how people actually use it.</p>
-  <p>My strongest hands-on delivery experience is on <strong>Google Cloud</strong>, with additional experience in <strong>AWS-based environments</strong>. These examples focus on engineering approaches and supply chain challenges without disclosing proprietary rules or internal data.</p>
+  <p>Three examples from my work at Ocean Network Express: what decision the team needed to make, what I built, and how the results were used. Internal data, rules, and metrics are not published here.</p>
 
   <section class="work-entry" id="container-forecasting">
     <h2>1. Production forecasting for container flows</h2>
-    <p><strong>Problem:</strong> Container planning requires weekly forecasts of equipment movements and returns across ports, depots, equipment types, and customer flows. Operational data can be sparse or inconsistent, so forecasts must fit the cadence and constraints of planning teams.</p>
-    <p><strong>Contribution:</strong></p>
-    <ul>
-      <li>Developed Python and SQL forecasting workflows with historical features, sparse-data fallback logic, model evaluation, and recurring output generation.</li>
-      <li>Connected models with booking and container movement data to support repositioning and return planning.</li>
-      <li>Worked with regional operations and product stakeholders to review exceptions, validate model behavior, and refine outputs for practical use.</li>
-    </ul>
-    <p><strong>Engineering &amp; deployment:</strong> Built and maintained cloud-based processing with <strong>BigQuery, Cloud Run, containerized Python workloads, and scheduled orchestration</strong>, with attention to validation, logging, testing, and repeatable releases.</p>
-    <p><strong>Outcome:</strong> Improved container movement forecast accuracy and delivered recurring decision-support outputs for global shipping operations.</p>
+    <p><strong>Decision:</strong> Anticipate weekly container movement and returns by location and equipment type so planners can prepare for imbalances.</p>
+    <p><strong>My contribution:</strong> Built Python and SQL workflows that combined booking and movement histories, used fallback logic for sparse data, and generated recurring forecasts. I worked with operations and product teams to review exceptions and refine the outputs.</p>
+    <p><strong>Validation and delivery:</strong> Evaluated forecasts on historical data and reviewed exceptions with operations teams. The scheduled workflow used BigQuery and Cloud Run, with logging and validation around recurring runs.</p>
+    <p><strong>Outcome:</strong> Delivered recurring forecasts used to support equipment repositioning and return planning.</p>
   </section>
 
   <section class="work-entry" id="operational-optimization">
-    <h2>2. Cost optimization and supply chain decision systems</h2>
-    <p><strong>Problem:</strong> Equipment repositioning and transportation decisions involve location constraints, historical flows, tariffs, and competing cost and service objectives. Planners need transparent scenario comparisons reflecting how the network operates.</p>
-    <p><strong>Contribution:</strong></p>
-    <ul>
-      <li>Formulated operational questions as measurable optimization objectives, constraints, and cost rules.</li>
-      <li>Worked with movement histories, location hierarchies, equipment attributes, and transportation or storage cost inputs to build analytical workflows and proofs of concept.</li>
-      <li>Designed fallbacks, validation checks, and interpretable outputs to help business users investigate exceptions and compare options.</li>
-    </ul>
-    <p><strong>Engineering &amp; deployment:</strong> Implemented data preparation and calculation workflows using <strong>Python, SQL, and cloud data services</strong>, connecting source data, business logic, and consumable results. Focused on maintainable components that can evolve from analysis into operational tools.</p>
-    <p><strong>Outcome:</strong> Supported operating-cost reduction and more consistent evaluation of supply chain planning options.</p>
+    <h2>2. Network optimization for equipment repositioning</h2>
+    <p><strong>Decision:</strong> Choose where and when to move empty equipment while balancing availability, transport and storage costs, and network constraints.</p>
+    <p><strong>My contribution:</strong> Translated planning requirements into objectives and constraints. I connected historical movement and cost data to Python and SQL workflows that compared candidate plans and explained trade-offs to planners.</p>
+    <p><strong>Validation and delivery:</strong> Compared feasible scenarios on cost and service trade-offs and made exceptions visible for planner review.</p>
+    <p><strong>Outcome:</strong> Planners could compare options on a consistent basis. The comparisons are planning scenarios, not claims of realized savings.</p>
   </section>
 
   <section class="work-entry" id="gcp-delivery">
-    <h2>3. Forward-deployed cloud engineering and internal tools</h2>
-    <p><strong>Problem:</strong> Operational teams need usable, reliable solutions that fit existing processes, without depending on manual exports, disconnected scripts, or ongoing interpretation by an engineer.</p>
-    <p><strong>Contribution:</strong></p>
-    <ul>
-      <li>Took internal tools from <strong>user discovery and prototyping through data integration, implementation, deployment, and iteration</strong>.</li>
-      <li>Built Python data services and workflows, connected internal datasets and APIs, and developed ways to share forecasting and optimization outputs with users.</li>
-      <li>Owned decisions around runtime design, packaging, deployment, error handling, testing, and ongoing maintenance while working with IT, product, and operations teams.</li>
-    </ul>
-    <p><strong>Engineering &amp; deployment:</strong> Hands-on with <strong>GCP (BigQuery, Cloud Run, workflow orchestration)</strong>, <strong>AWS-based platforms</strong>, Python, SQL, Git, containers, CI/CD practices, and cloud-native development. Experience spans modeling, data systems, and operational delivery.</p>
-    <p><strong>Outcome:</strong> Delivered internal analytics and decision-support tools end to end, reducing the gap between business problems and practical applications.</p>
+    <h2>3. Cloud delivery for internal tools</h2>
+    <p><strong>Decision:</strong> Make forecasts and planning outputs usable without relying on manual exports or one-off scripts.</p>
+    <p><strong>My contribution:</strong> Worked from user discovery through data integration and deployment. I built containerized Python workflows, connected SQL data and APIs, and made decisions about scheduling, error handling, validation, and releases.</p>
+    <p><strong>Outcome:</strong> Delivered repeatable workflows on Google Cloud using BigQuery, Cloud Run, and scheduled orchestration. I also have experience with AWS-based environments; Google Cloud is my primary production platform.</p>
   </section>
 
-  <section class="work-approach">
-    <h2>How I Work</h2>
-    <p><strong>Discover the workflow.</strong> Work directly with decision-makers to define the problem, operational constraints, inputs, and measures of success.</p>
-    <p><strong>Build the full solution.</strong> Move between data engineering, modeling, APIs, cloud services, and user-facing delivery as needed.</p>
-    <p><strong>Ship and improve.</strong> Validate against real cases, automate repeatable execution, monitor failures, and iterate with users after deployment.</p>
-    <p>I lead and mentor <strong>six data scientists</strong> while staying close to architecture, code, and delivery. My domain expertise is in <strong>global shipping and supply chain management</strong>, including container flows, forecasting, transportation costs, and operational planning.</p>
-    <p>For more about my background, see my <a href="{{ '/cv/' | relative_url }}">CV</a> and <a href="{{ '/skills/' | relative_url }}">technical skills</a>.</p>
-  </section>
+  <p class="work-context"><a href="{{ '/cv/' | relative_url }}">CV</a> · <a href="{{ '/skills/' | relative_url }}">Technical skills</a> · <a href="{{ '/research/' | relative_url }}">Research and publications</a></p>
 </div>

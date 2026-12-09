@@ -1,4 +1,4 @@
-summary: Data Science Manager in global shipping with a hands-on, forward-deployed approach to supply chain problems. I work with operations teams to design, build, and deploy forecasting, optimization, and decision-support tools on GCP and AWS-based platforms, while leading six data scientists.
+summary: Data Science Manager at Ocean Network Express in Singapore. I lead six data scientists and build production forecasting, optimization, and decision-support systems, primarily on Google Cloud.
 focus:
 - title: Production forecasting for container flows
   number: '01'
@@ -11,7 +11,7 @@ focus:
   short_title: Forecasting
   problem: Equipment planning depends on reliable forecasts across ports, locations, equipment types, and customer flows.
   contribution: Built forecasting workflows with historical features, model validation, sparse-data fallbacks, and scheduled cloud execution.
-- title: Lower operating costs through decision systems
+- title: Network optimization and scenario comparison
   number: '02'
   description: Developed analytical workflows for equipment repositioning, transport and storage costs, and scenario comparison to support operational planning decisions.
   tags:
@@ -116,5 +116,5 @@ education:
 languages:
 - Chinese — native Mandarin
 - English — full professional proficiency
-- Japanese — conversational; JLPT N2
-career_focus: Interested in forward-deployed engineering, applied science, and technical leadership roles where cloud engineering and deep supply chain domain knowledge meet, alongside hands-on data science leadership roles.
+- Japanese — JLPT N2; basic spoken conversation
+career_focus: Interested in applied science and hands-on technical leadership in forecasting, optimization, and production machine learning.
