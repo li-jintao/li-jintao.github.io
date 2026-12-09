@@ -47,8 +47,8 @@ def check_site(root):
 
     # Validate the pages currently published by the simplified, text-first site.
     expected = {
-        "/": ["Ocean Network Express", "six data scientists", "Areas of Work", "Forward Deployed Engineer"],
-        "/work/": ["Selected Work", "Problem:", "Contribution:", "Outcome:", "container movement", "Google Cloud"],
+        "/": ["Ocean Network Express", "six data scientists", "Selected projects", "Applied data science"],
+        "/work/": ["Selected Work", "Decision:", "My contribution:", "Outcome:", "container movement", "Google Cloud"],
         "/cv/": ["Professional Summary", "Professional Experience", "Kyoto University"],
         "/skills/": ["Cloud engineering", "Supply chain systems", "Representative Technical Stack"],
         "/research/": ["Physical Review X", "Selected publications", "Research illustration"],

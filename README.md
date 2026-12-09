@@ -1,6 +1,6 @@
 # Jintao Li | Personal Website
 
-Source for [li-jintao.github.io](https://li-jintao.github.io), a compact personal site focused on **forward-deployed engineering, cloud delivery, applied ML, and supply chain management**.
+Source for [li-jintao.github.io](https://li-jintao.github.io), a compact personal site focused on **applied data science, production forecasting, optimization, and cloud delivery**.
 
 ## Pages and content
 
@@ -20,7 +20,7 @@ Design is intentionally text-first. The sole stylesheet is `assets/css/career.cs
 
 - `images/profile.png`: profile photograph shared by the site and SEO metadata.
 - `images/research-overview.png`: research illustration shown directly on the research page.
-- `images/research-overview.pdf`: full-resolution research illustration.
+- `images/research-overview.pdf`: archived research illustration; the Research page links to the published papers.
 - `assets/images/monogram.svg`: favicon.
 
 Change the profile picture once in `images/profile.png`; the sidebar and metadata reference this same file. Research illustrations should remain directly visible.

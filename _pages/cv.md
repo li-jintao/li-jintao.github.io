@@ -16,7 +16,7 @@ Data Science Manager · Singapore
 
 ## Professional Summary
 
-Data science manager with a Ph.D. background and experience in applied machine learning, forecasting, optimization, and decision-support systems. I lead six data scientists at Ocean Network Express and remain hands-on in analytical design, validation, and production delivery on Google Cloud.
+I lead six data scientists at Ocean Network Express and stay hands-on across forecasting, optimization, model validation, and production delivery on Google Cloud. I hold a Ph.D. in Chemical Engineering from Kyoto University. [See selected work]({{ '/work/' | relative_url }}).
 
 ## Professional Experience
 

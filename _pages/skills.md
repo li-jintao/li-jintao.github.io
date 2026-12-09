@@ -1,7 +1,7 @@
 ---
 layout: career
 title: Skills & Expertise
-description: Cloud engineering, forward-deployed delivery, machine learning and optimization for global supply chain operations.
+description: Applied machine learning, optimization, production cloud engineering, and technical leadership.
 permalink: /skills/
 redirect_from:
   - /skills
@@ -9,13 +9,13 @@ redirect_from:
 
 # Skills & Expertise
 
-I combine **hands-on software and cloud engineering** with applied data science and supply chain domain expertise. My approach is to work closely with operational users, understand the decision process, and take solutions all the way into a usable, maintainable environment.
+I work across applied machine learning, optimization, and the cloud systems that put them to use. My production experience is strongest on Google Cloud.
 
 ## Areas of Expertise
 
 ### Cloud engineering & end-to-end delivery
 
-Designing and implementing internal tools from requirements and data integration through Python/SQL services, containerized execution, testing, deployment, monitoring, and iteration with users. Experience across **GCP and AWS-based environments**, with substantial hands-on GCP delivery using **BigQuery, Cloud Run, and scheduled workflows**.
+Designing and implementing internal tools from requirements and data integration through Python/SQL services, containerized execution, testing, deployment, monitoring, and iteration with users. Hands-on production delivery using **BigQuery, Cloud Run, and scheduled workflows**; additional experience with AWS-based environments.
 
 ### Supply chain systems & optimization
 
@@ -25,7 +25,7 @@ Container movement and return flows, equipment repositioning, transportation and
 
 Time series and demand forecasting, feature engineering, regression, model selection, evaluation, sparse-data fallback logic, validation, and connecting predictions to the cadence and granularity of operational decisions.
 
-### Forward-deployed problem solving
+### Working with operational teams
 
 Working directly with operations, product, and IT stakeholders to map workflows, clarify requirements, prototype quickly, handle exceptions, build usable results, and support adoption after deployment.
 
@@ -36,7 +36,7 @@ Leading and mentoring six data scientists, reviewing architecture and modeling a
 ## Representative Technical Stack
 
 - **Languages & engineering:** Python, SQL, C++, Git, Linux, APIs, containerization, testing, CI/CD
-- **Cloud & data platforms:** GCP, AWS, BigQuery, Cloud Run, workflow orchestration
+- **Cloud & data platforms:** GCP, BigQuery, Cloud Run, workflow orchestration; additional AWS exposure
 - **ML & analytical tools:** Pandas, NumPy, scikit-learn, PyTorch, TensorFlow, forecasting, optimization and simulation
 - **Delivery:** Data pipeline design, validation, deployment, reliability, monitoring, stakeholder feedback
 
@@ -44,6 +44,6 @@ Leading and mentoring six data scientists, reviewing architecture and modeling a
 
 - Mandarin Chinese: Native
 - English: Professional
-- Japanese: Conversational
+- Japanese: JLPT N2; basic spoken conversation
 
 Read more about [end-to-end projects]({{ '/work/' | relative_url }}) and [professional experience]({{ '/cv/' | relative_url }}).
