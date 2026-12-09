@@ -22,4 +22,4 @@ I build **forecasting, optimization, and decision-support systems** for complex 
 
 ## Research background
 
-I earned a Ph.D. in Chemical Engineering at Kyoto University, where I used computational models to study collective behavior. My [first-author paper in *Physical Review X*](https://doi.org/10.1103/PhysRevX.11.031025) is a good starting point for the research side of my work. Before Kyoto, I studied chemical and biomolecular engineering at HKUST and chemical engineering at Southwest Petroleum University.
+I earned a Ph.D. in Chemical Engineering at Kyoto University, where I used computational models to study collective behavior. Before Kyoto, I studied chemical and biomolecular engineering at HKUST and chemical engineering at Southwest Petroleum University.

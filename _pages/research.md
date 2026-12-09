@@ -2,7 +2,7 @@
 layout: archive
 title: "Scientific background & publications"
 eyebrow: Research
-description: First-author publications and selected talks on computational modeling and collective dynamics.
+description: Selected publications and talks on computational modeling and collective dynamics.
 permalink: /research/
 redirect_from:
   - /research
@@ -14,14 +14,14 @@ That work shapes how I approach applied data science: make assumptions explicit,
 
 ## Selected publications
 
+- <ins>J. Li</ins>, S. Schnyder, M. Turner, and R. Yamamoto (2022).
+  [Competition between Cell Types under Cell Cycle Regulation with Apoptosis](https://doi.org/10.1103/PhysRevResearch.4.033156).
+  *Physical Review Research*, 4, 033156.
+
 - <ins>J. Li</ins>, S. Schnyder, M. Turner, and R. Yamamoto (2021).
   [Role of the Cell Cycle in Collective Cell Dynamics](https://doi.org/10.1103/PhysRevX.11.031025).
   *Physical Review X*, 11, 031025.
   *[(Highlighted by Kyoto University)](https://www.kyoto-u.ac.jp/ja/research-news/2021-08-02)*
-
-- <ins>J. Li</ins>, S. Schnyder, M. Turner, and R. Yamamoto (2022).
-  [Competition between Cell Types under Cell Cycle Regulation with Apoptosis](https://doi.org/10.1103/PhysRevResearch.4.033156).
-  *Physical Review Research*, 4, 033156.
 
 - J. Wang, <ins>J. Li</ins>, W. Cao, L. Zhu, and R. Lakerveld (2020).
   An ion-specific electrolyte non-random two-liquid segment activity coefficient model with improved predictive capabilities for aqueous electrolyte solutions.
